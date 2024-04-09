@@ -13,6 +13,6 @@ Computernewb is looking for anyone willing to translate CollabVM into their lang
         - `author`: Your name/username
     - Then, translate each line in `stringKeys` into your language.
 5. Commit the language file to your fork
-6. Open `/static/lang/languages.json` in your editor, and add your language to the end of `languages`. For example, it could become `"languages": ["en-us", "de-de", "pirate"],`
+6. Open `/static/lang/languages.json` in your editor, and add your language to the end of `languages`. For example, it could become `"languages": ["en-us", "de-de"],`
 7. Head to https://github.com/computernewb/collab-vm-1.2-webapp/compare and open a pull request from your fork! You can title it something simple like "Add German"
 8. We'll review your PR and merge your language into the repo
