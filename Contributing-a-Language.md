@@ -4,7 +4,7 @@ Computernewb is looking for anyone willing to translate CollabVM into their lang
 
 1. Switch to the code section and click "Fork" to create your own fork of this repository.
 2. In your fork's source tree, head to `/static/lang/` and open `en-us.json`. Copy the entire file.
-3. Create a new file at `/static/lang/<country>-<language>.json` (use the Add File button if you use the github web UI), where `<country>` and `<language>` are both ISO country and language codes. For example: `de-de.json`
+3. Create a new file at `/static/lang/<language>-<country>.json` (use the Add File button if you use the github web UI), where `<language>` and `<country>` are both ISO country and language codes. For example: `de-de.json`
 4. Paste the content of en-us.json and start editing!
     - For the top four fields, you'll want to fill the following:
         - `languageName`: The name of your language, in your language (e.g. "Deutsch")
